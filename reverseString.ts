@@ -1,7 +1,7 @@
 /**
  * Reverse sentence
  */
-const st = "I am attending playwrigt session";
+let st = "I am attending playwrigt session";
 let arr = st.split(" ");
 let reverse = "";
 for(let i=0;i<arr.length;i++) {
