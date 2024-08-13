@@ -4,14 +4,19 @@
 let map = new Map([[1,5],[5,8],[3,2]]);
 map.set(4,2);
 map.set(5,4);
+map.set(9,4);
+map.set(2,4);
 console.log('final map..'+map)
 
+/**
+ * Deleting keys from map
+ */
+map.delete(5);
 
-function printmap(map: any){
-    for(let [key,value] of map){
-        console.log(key+"="+value);
-    }
+for(let [key,value] of map){
+    console.log(key+"="+value);
 }
+
 /**
  * Sort map by keys
  */
