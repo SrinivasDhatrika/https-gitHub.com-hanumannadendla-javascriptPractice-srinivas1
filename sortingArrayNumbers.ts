@@ -40,14 +40,16 @@ let ca=d.sort(function(a, b){
 console.log(ca)
 
 //sort by word length  in the sentence
-
-let sen ="I am learning typescript from google";
-let df = sen.split(" ").sort(function(a, b){
-    if(a.length < b.length) { return -1; }
-    if(a.length > b.length) { return 1; }
-    return 0;
-});
-console.log(df.join(" "));
+function sortByWordLength(){
+    let sen ="I am learning typescript from google";
+    let df = sen.split(" ").sort(function(a, b){
+        if(a.length < b.length) { return -1; }
+        if(a.length > b.length) { return 1; }
+        return 0;
+    });
+    console.log(df.join(" "));
+}
+sortByWordLength();
 
 
 

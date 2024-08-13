@@ -7,7 +7,7 @@ map.set(5,4);
 console.log('final map..'+map)
 
 
-function printmap(map){
+function printmap(map: any){
     for(let [key,value] of map){
         console.log(key+"="+value);
     }
