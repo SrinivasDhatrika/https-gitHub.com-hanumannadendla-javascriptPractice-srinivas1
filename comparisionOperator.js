@@ -9,6 +9,6 @@ function test(){
     var v ="hanuma"
     console.log(v)
     console.log(a)
-    console.log(v==va)
+    console.log(v==va);
 }
 test()
