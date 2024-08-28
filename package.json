@@ -1,11 +1,9 @@
 {
-  "name": "javascriptpractice",
-  "version": "1.0.0",
-  "main": "comparisionOperator.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "devDependencies": {
+    "@types/mssql": "^9.1.5",
+    "typescript": "^5.5.4"
   },
-  "author": "",
-  "license": "ISC",
-  "description": ""
+  "dependencies": {
+    "mssql": "^11.0.1"
+  }
 }
