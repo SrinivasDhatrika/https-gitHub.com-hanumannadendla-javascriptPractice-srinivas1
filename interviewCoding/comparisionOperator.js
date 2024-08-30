@@ -10,5 +10,9 @@ function test(){
     console.log(v)
     console.log(a)
     console.log(v==va);
+    var b ="5";
+    var c = "5";
+    console.log(b==c);
+    console.log(b===c);
 }
 test()
